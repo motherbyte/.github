@@ -1,0 +1,30 @@
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/banner-phone.svg">
+  <img src="assets/banner.svg" width="100%" alt="Motherbyte. Games and AI that run on your own device.">
+</picture>
+</p>
+
+Motherbyte is a software company from Buenos Aires, owned by [Nahuel Genchi](https://github.com/NahuelGenchi). It makes software you run yourself, starting with old games and AI.
+
+<br>
+
+<p><a href="https://dreamports.net"><img src="assets/dreamports.webp" width="100%" alt="Dreamports: a dolphin leaps out of the sea three times, going from big blocky pixels to a smooth drawing."></a></p>
+
+**[Dreamports](https://github.com/motherbyte/dreamports)** rebuilds classic games in modern code and plays them all from one launcher. You bring your own copy of the game, and it stays on your device.
+
+[**Play**](https://dreamports.net) &nbsp;·&nbsp; [Source code](https://github.com/motherbyte/dreamports) &nbsp;·&nbsp; [Help make one](https://github.com/motherbyte/dreamports#make-a-dreamport)
+
+<sub>Free and open source. An unofficial fan project, not affiliated with any game publisher.</sub>
+
+<br>
+
+<p><a href="https://huggingface.co/motherbyte/genesis"><img src="assets/genesis.svg" width="100%" alt="Genesis: four bytes of a compiled program turn back into the line of C they came from."></a></p>
+
+**[Genesis](https://huggingface.co/motherbyte/genesis)** is an open-weight AI model for coding and decompilation. It runs offline on Windows, macOS and Linux, on a computer with at least 16 GB of memory.
+
+[**Download**](https://huggingface.co/motherbyte/genesis/tree/main) &nbsp;·&nbsp; [How to run it](https://huggingface.co/motherbyte/genesis#quick-start)
+
+<br>
+
+Found a bug or have an idea? [Open an issue](https://github.com/motherbyte/dreamports/issues) on Dreamports, or write to [Nahuel on X](https://x.com/NahuelGenchi).
