@@ -1,7 +1,7 @@
 <p>
 <picture>
-  <source media="(min-width: 601px)" srcset="https://raw.githubusercontent.com/motherbyte/.github/main/profile/assets/banner.svg">
-  <img src="https://raw.githubusercontent.com/motherbyte/.github/main/profile/assets/banner-phone.png" width="100%" alt="Motherbyte. Games and AI that run on your own device.">
+  <source media="(min-width: 601px)" srcset="https://raw.githubusercontent.com/motherbyte/.github/main/profile/assets/bits.png">
+  <img src="https://raw.githubusercontent.com/motherbyte/.github/main/profile/assets/bits-phone.png" width="100%" alt="The Motherbyte statue, holding up a cube, with bytes lit up all around.">
 </picture>
 </p>
 
